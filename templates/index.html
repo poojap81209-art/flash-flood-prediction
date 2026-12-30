@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head><title>Flash Flood Prediction</title></head>
+<body>
+<h1>Flash Flood Prediction System</h1>
+<form action="/predict" method="POST">
+Rainfall: <input type="number" name="rainfall" required><br><br>
+Duration: <input type="number" name="duration" required><br><br>
+Previous Rainfall: <input type="number" name="prev_rain" required><br><br>
+Soil Moisture: <input type="number" name="soil" required><br><br>
+River Level: <input type="number" name="river" required><br><br>
+Temperature: <input type="number" name="temp" required><br><br>
+Slope: <input type="number" name="slope" required><br><br>
+Land Cover: <input type="number" name="land" required><br><br>
+Drainage: <input type="number" name="drainage" required><br><br>
+<button type="submit">Predict</button>
+</form>
+</body>
+</html>
